@@ -2,7 +2,7 @@
 
 Protocol changes to `p_new`, the target architecture, or `MATCH_TOKENS` must be written here before the code changes. WP0 does not make such a change.
 
-## 000 — Plan files were not in the workspace (2026-09-30)
+## 000: Plan files were not in the repo (2026-09-30)
 
 The brief said to read, in order:
 
@@ -14,7 +14,7 @@ The brief said to read, in order:
 - `03_EVALUATION_PROTOCOL.md`
 - `08_HYPERPARAMETERS.md`
 
-None of those files were present anywhere in the workspace. No NCERT corpus was downloaded. No 300-item exam was generated. Class 1–6 training was not started.
+None of those files were present anywhere in the repo. No NCERT corpus was downloaded. No 300-item exam was generated. Class 1–6 training was not started.
 
 What WP0 locked from the brief text itself, without renumbering:
 
@@ -35,7 +35,7 @@ What WP0 locked from the brief text itself, without renumbering:
 
 NCERT text is not redistributed. Later packages may download official PDFs and extract them locally.
 
-## 001 — WP2 corpus BPE vocab target (2026-10-01)
+## 001: WP2 corpus BPE vocab target (2026-10-01)
 
 WP2 asks for a corpus-native BPE and 512-token blocks. No plan file states the BPE vocab size. `model.vocab_size` stays 50257. Target depth, width, heads, `p_new`, and `MATCH_TOKENS` are unchanged.
 
@@ -46,7 +46,7 @@ WP2 asks for a corpus-native BPE and 512-token blocks. No plan file states the B
 | Block length | 512. A shorter tail is counted and not stored as a block. |
 | Language-model weights | Not loaded. Not trained. |
 
-## 002 — Learner uses the corpus BPE (2026-10-01)
+## 002: Learner uses the corpus BPE (2026-10-01)
 
 WP3 switches the learner off tiktoken GPT-2 and onto the WP2 corpus BPE. This is a vocabulary and context-length change. It is not a curriculum matrix.
 
@@ -63,7 +63,7 @@ WP3 switches the learner off tiktoken GPT-2 and onto the WP2 corpus BPE. This is
 
 The old ~16M debug count and ~124M target count included a 50257-word embedding table. Those counts are not preserved. Depth and width were not widened to chase them.
 
-## 003 — WP3b continues the Class 1 debug checkpoint (2026-10-01)
+## 003: WP3b continues the Class 1 debug checkpoint (2026-10-01)
 
 WP3b does not change `p_new`, `MATCH_TOKENS`, depth, width, vocab, or block size. It does not train Classes 2–6 or the 12-layer model.
 
