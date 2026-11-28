@@ -1,4 +1,4 @@
-# Amendment — pretrained learner for WP12
+# Amendment: pretrained learner for WP12
 
 WP12 does not train the 4.3M debug model and does not resume any earlier checkpoint.
 

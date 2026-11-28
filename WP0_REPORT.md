@@ -1,4 +1,4 @@
-# School-Curriculum LM — WP0 status report
+# School-Curriculum LM: WP0 status report
 
 Date: 2026-09-30  
 Scope executed: **WP0 only**. Stopped after it passed.  
